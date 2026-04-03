@@ -27,7 +27,7 @@ The goal is to build a scalable, maintainable, and production-ready CRM.
 - Vite
 - Pinia
 - Vue Router
-- Bootstrap or Tailwind
+- Tailwind
 
 ### Infrastructure
 - Docker
