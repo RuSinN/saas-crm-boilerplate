@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Symfony + Vue Multi-Tenant SaaS Boilerplate
 
 ## Features
@@ -26,3 +27,6 @@
 
 ```bash
 docker compose up -d
+=======
+# saas-crm-boilerplate
+>>>>>>> 1581b7dca5fa89bce79e64e2a2c861897c65c0b8
