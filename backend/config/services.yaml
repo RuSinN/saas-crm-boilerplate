@@ -1,0 +1,29 @@
+parameters:
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+        exclude:
+            # Domain layer must NOT be wired by Symfony — it is framework-independent.
+            - '../src/*/Domain/'
+            - '../src/Kernel.php'
+
+    # Interface → implementation bindings
+    App\User\Domain\Repository\UserRepositoryInterface:
+        class: App\User\Infrastructure\Persistence\DoctrineUserRepository
+
+    App\Auth\Application\Port\TokenGeneratorInterface:
+        class: App\Auth\Infrastructure\Security\LexikTokenGenerator
+
+    App\Customer\Domain\Repository\CustomerRepositoryInterface:
+        class: App\Customer\Infrastructure\Persistence\DoctrineCustomerRepository
+
+    App\Contact\Domain\Repository\ContactRepositoryInterface:
+        class: App\Contact\Infrastructure\Persistence\DoctrineContactRepository
+
+    App\Company\Domain\Repository\CompanyRepositoryInterface:
+        class: App\Company\Infrastructure\Persistence\DoctrineCompanyRepository

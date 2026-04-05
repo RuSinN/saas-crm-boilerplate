@@ -1,0 +1,19 @@
+when@dev:
+    nelmio_api_doc:
+        resource: '@NelmioApiDocBundle/config/routing/swaggerui.php'
+        prefix: /api/doc
+
+auth:
+    resource: '../src/Auth/Infrastructure/Http/routes.yaml'
+
+users:
+    resource: '../src/User/Infrastructure/Http/routes.yaml'
+
+customers:
+    resource: '../src/Customer/Infrastructure/Http/routes.yaml'
+
+contacts:
+    resource: '../src/Contact/Infrastructure/Http/routes.yaml'
+
+companies:
+    resource: '../src/Company/Infrastructure/Http/routes.yaml'

@@ -1,0 +1,15 @@
+framework:
+    secret: '%env(APP_SECRET)%'
+    http_method_override: false
+    handle_all_throwables: true
+
+    # Session disabled — stateless JWT API
+    session: false
+
+    # PHP files cache
+    php_errors:
+        log: true
+
+when@test:
+    framework:
+        test: true

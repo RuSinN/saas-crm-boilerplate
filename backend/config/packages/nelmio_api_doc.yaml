@@ -1,0 +1,16 @@
+nelmio_api_doc:
+  documentation:
+    info:
+      title: CRM SaaS API
+      description: REST API for the CRM SaaS backend.
+      version: '1.0.0'
+    components:
+      securitySchemes:
+        bearerAuth:
+          type: http
+          scheme: bearer
+          bearerFormat: JWT
+  # Only document routes under /api
+  areas:
+    path_patterns:
+      - ^/api(?!/doc$)

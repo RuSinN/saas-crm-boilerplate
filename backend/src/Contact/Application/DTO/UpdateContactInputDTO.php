@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+namespace App\Contact\Application\DTO;
+
+final readonly class UpdateContactInputDTO
+{
+    public function __construct(
+        public ?string $customerId = null,
+        public ?string $name       = null,
+        public ?string $email      = null,
+        public ?string $phone      = null,
+    ) {}
+}

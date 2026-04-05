@@ -1,0 +1,3 @@
+company_controllers:
+    resource: './Controller/'
+    type: attribute
