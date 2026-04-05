@@ -1,2 +1,37 @@
+# ─── Dependencies ───────────────────────────────────────────────────────────
+frontend/node_modules/
+backend/vendor/
+
+# ─── Environment files ───────────────────────────────────────────────────────
+.env
 .env.local
 .env.*.local
+backend/.env.local
+backend/.env.*.local
+backend/config/secrets/prod/prod.decrypt.private.php
+frontend/.env.local
+frontend/.env.*.local
+
+# ─── Backend (Symfony) ───────────────────────────────────────────────────────
+backend/var/
+backend/public/bundles/
+backend/config/jwt/
+backend/.phpunit.cache/
+backend/phpunit.xml
+
+# ─── Frontend (Vite / Vue) ───────────────────────────────────────────────────
+frontend/dist/
+frontend/.vite/
+
+# ─── Docker / infrastructure ────────────────────────────────────────────────
+docker/db/data/
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ─────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
